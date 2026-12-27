@@ -2,13 +2,13 @@ github is not a social media platform.
 - contact me: iconiclyn@gmail.com 
 
 <details>
-<summary><b>open source contributions (133 PRs merged) - click to expand</b></summary>
+<summary><b>open source contributions (134 PRs merged) - click to expand</b></summary>
 
 <!-- merged-prs:start -->
 
 | | Repository | ⭐ Stars | 🔀 Merged PRs |
 |:-:|:--|--:|:--|
-| <img src="https://github.com/pingdotgg.png?size=40" width="20" height="20" alt="pingdotgg"> | [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) | 113.9k | [`#33064`](https://github.com/pingdotgg/t3code/pull/33064) |
+| <img src="https://github.com/pingdotgg.png?size=40" width="20" height="20" alt="pingdotgg"> | [**pingdotgg/t3code**](https://github.com/pingdotgg/t3code) | 114.1k | [`#33064`](https://github.com/pingdotgg/t3code/pull/33064) |
 | <img src="https://github.com/fabricjs.png?size=40" width="20" height="20" alt="fabricjs"> | [**fabricjs/fabric.js**](https://github.com/fabricjs/fabric.js) | 31.6k | [`#11209`](https://github.com/fabricjs/fabric.js/pull/11209) |
 | <img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt="erkamyaman"> | [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) | 18.5k | [`#410`](https://github.com/erkamyaman/rust-anything/pull/410) |
 | <img src="https://github.com/The-PR-Agent.png?size=40" width="20" height="20" alt="The-PR-Agent"> | [**The-PR-Agent/pr-agent**](https://github.com/The-PR-Agent/pr-agent) | 17.3k | [`#4774`](https://github.com/The-PR-Agent/pr-agent/pull/4774) [`#4775`](https://github.com/The-PR-Agent/pr-agent/pull/4775) |
@@ -75,6 +75,7 @@ github is not a social media platform.
 | <img src="https://github.com/fi3ework.png?size=40" width="20" height="20" alt="fi3ework"> | [**fi3ework/vite-plugin-checker**](https://github.com/fi3ework/vite-plugin-checker) | 1.3k | [`#910`](https://github.com/fi3ework/vite-plugin-checker/pull/910) |
 | <img src="https://github.com/LavaMoat.png?size=40" width="20" height="20" alt="LavaMoat"> | [**LavaMoat/LavaMoat**](https://github.com/LavaMoat/LavaMoat) | 1.3k | [`#2165`](https://github.com/LavaMoat/LavaMoat/pull/2165) |
 | <img src="https://github.com/orhun.png?size=40" width="20" height="20" alt="orhun"> | [**orhun/rustypaste**](https://github.com/orhun/rustypaste) | 1.2k | [`#676`](https://github.com/orhun/rustypaste/pull/676) |
+| <img src="https://github.com/emoon.png?size=40" width="20" height="20" alt="emoon"> | [**emoon/rust_minifb**](https://github.com/emoon/rust_minifb) | 1.2k | [`#447`](https://github.com/emoon/rust_minifb/pull/447) |
 | <img src="https://github.com/ZHangZHengEric.png?size=40" width="20" height="20" alt="ZHangZHengEric"> | [**ZHangZHengEric/Sage**](https://github.com/ZHangZHengEric/Sage) | 1.2k | [`#365`](https://github.com/ZHangZHengEric/Sage/pull/365) |
 | <img src="https://github.com/optiland.png?size=40" width="20" height="20" alt="optiland"> | [**optiland/optiland**](https://github.com/optiland/optiland) | 1.2k | [`#1129`](https://github.com/optiland/optiland/pull/1129) |
 | <img src="https://github.com/iommirocks.png?size=40" width="20" height="20" alt="iommirocks"> | [**iommirocks/iommi**](https://github.com/iommirocks/iommi) | 1.1k | [`#756`](https://github.com/iommirocks/iommi/pull/756) |
@@ -91,17 +92,17 @@ github is not a social media platform.
 | <img src="https://github.com/spencermountain.png?size=40" width="20" height="20" alt="spencermountain"> | [**spencermountain/wtf_wikipedia**](https://github.com/spencermountain/wtf_wikipedia) | 859 | [`#609`](https://github.com/spencermountain/wtf_wikipedia/pull/609) |
 | <img src="https://github.com/LibreSign.png?size=40" width="20" height="20" alt="LibreSign"> | [**LibreSign/libresign**](https://github.com/LibreSign/libresign) | 851 | [`#9685`](https://github.com/LibreSign/libresign/pull/9685) |
 | <img src="https://github.com/kudobuilder.png?size=40" width="20" height="20" alt="kudobuilder"> | [**kudobuilder/kuttl**](https://github.com/kudobuilder/kuttl) | 829 | [`#751`](https://github.com/kudobuilder/kuttl/pull/751) |
-| <img src="https://github.com/maks-sh.png?size=40" width="20" height="20" alt="maks-sh"> | [**maks-sh/scikit-uplift**](https://github.com/maks-sh/scikit-uplift) | 823 | [`#289`](https://github.com/maks-sh/scikit-uplift/pull/289) |
+| <img src="https://github.com/maks-sh.png?size=40" width="20" height="20" alt="maks-sh"> | [**maks-sh/scikit-uplift**](https://github.com/maks-sh/scikit-uplift) | 824 | [`#289`](https://github.com/maks-sh/scikit-uplift/pull/289) |
+| <img src="https://github.com/HNGSeries.png?size=40" width="20" height="20" alt="HNGSeries"> | [**HNGSeries/mfilm-canon-film-simulation**](https://github.com/HNGSeries/mfilm-canon-film-simulation) | 822 | [`#210`](https://github.com/HNGSeries/mfilm-canon-film-simulation/pull/210) |
 | <img src="https://github.com/sunng87.png?size=40" width="20" height="20" alt="sunng87"> | [**sunng87/pgwire**](https://github.com/sunng87/pgwire) | 821 | [`#495`](https://github.com/sunng87/pgwire/pull/495) |
 | <img src="https://github.com/tokensave-dev.png?size=40" width="20" height="20" alt="tokensave-dev"> | [**tokensave-dev/tokensave-cli**](https://github.com/tokensave-dev/tokensave-cli) | 821 | [`#1131`](https://github.com/tokensave-dev/tokensave-cli/pull/1131) |
-| <img src="https://github.com/HNGSeries.png?size=40" width="20" height="20" alt="HNGSeries"> | [**HNGSeries/mfilm-canon-film-simulation**](https://github.com/HNGSeries/mfilm-canon-film-simulation) | 818 | [`#210`](https://github.com/HNGSeries/mfilm-canon-film-simulation/pull/210) |
 | <img src="https://github.com/blaylockbk.png?size=40" width="20" height="20" alt="blaylockbk"> | [**blaylockbk/Herbie**](https://github.com/blaylockbk/Herbie) | 808 | [`#568`](https://github.com/blaylockbk/Herbie/pull/568) |
 | <img src="https://github.com/pyRiemann.png?size=40" width="20" height="20" alt="pyRiemann"> | [**pyRiemann/pyRiemann**](https://github.com/pyRiemann/pyRiemann) | 789 | [`#519`](https://github.com/pyRiemann/pyRiemann/pull/519) |
 | <img src="https://github.com/biojppm.png?size=40" width="20" height="20" alt="biojppm"> | [**biojppm/rapidyaml**](https://github.com/biojppm/rapidyaml) | 772 | [`#720`](https://github.com/biojppm/rapidyaml/pull/720) |
 | <img src="https://github.com/nominal-io.png?size=40" width="20" height="20" alt="nominal-io"> | [**nominal-io/instro**](https://github.com/nominal-io/instro) | 739 | [`#783`](https://github.com/nominal-io/instro/pull/783) |
 | <img src="https://github.com/silverstripe.png?size=40" width="20" height="20" alt="silverstripe"> | [**silverstripe/silverstripe-framework**](https://github.com/silverstripe/silverstripe-framework) | 729 | [`#12100`](https://github.com/silverstripe/silverstripe-framework/pull/12100) |
 | <img src="https://github.com/simple-acme.png?size=40" width="20" height="20" alt="simple-acme"> | [**simple-acme/simple-acme**](https://github.com/simple-acme/simple-acme) | 728 | [`#847`](https://github.com/simple-acme/simple-acme/pull/847) |
-| <img src="https://github.com/mitos-editor.png?size=40" width="20" height="20" alt="mitos-editor"> | [**mitos-editor/mitos**](https://github.com/mitos-editor/mitos) | 704 | [`#1321`](https://github.com/mitos-editor/mitos/pull/1321) |
+| <img src="https://github.com/mitos-editor.png?size=40" width="20" height="20" alt="mitos-editor"> | [**mitos-editor/mitos**](https://github.com/mitos-editor/mitos) | 705 | [`#1321`](https://github.com/mitos-editor/mitos/pull/1321) |
 | <img src="https://github.com/yoheimuta.png?size=40" width="20" height="20" alt="yoheimuta"> | [**yoheimuta/protolint**](https://github.com/yoheimuta/protolint) | 701 | [`#610`](https://github.com/yoheimuta/protolint/pull/610) |
 | <img src="https://github.com/solongate.png?size=40" width="20" height="20" alt="solongate"> | [**solongate/agent-security**](https://github.com/solongate/agent-security) | 691 | [`#448`](https://github.com/solongate/agent-security/pull/448) |
 | <img src="https://github.com/absolute-version.png?size=40" width="20" height="20" alt="absolute-version"> | [**absolute-version/commit-and-tag-version**](https://github.com/absolute-version/commit-and-tag-version) | 665 | [`#370`](https://github.com/absolute-version/commit-and-tag-version/pull/370) |
@@ -118,7 +119,7 @@ github is not a social media platform.
 | <img src="https://github.com/elixir-nx.png?size=40" width="20" height="20" alt="elixir-nx"> | [**elixir-nx/scholar**](https://github.com/elixir-nx/scholar) | 502 | [`#396`](https://github.com/elixir-nx/scholar/pull/396) |
 | <img src="https://github.com/Kyon147.png?size=40" width="20" height="20" alt="Kyon147"> | [**Kyon147/laravel-shopify**](https://github.com/Kyon147/laravel-shopify) | 501 | [`#535`](https://github.com/Kyon147/laravel-shopify/pull/535) |
 | <img src="https://github.com/ExtractPDF4J.png?size=40" width="20" height="20" alt="ExtractPDF4J"> | [**ExtractPDF4J/ExtractPDF4J**](https://github.com/ExtractPDF4J/ExtractPDF4J) | 490 | [`#138`](https://github.com/ExtractPDF4J/ExtractPDF4J/pull/138) |
-| <img src="https://github.com/floydspace.png?size=40" width="20" height="20" alt="floydspace"> | [**floydspace/serverless-esbuild**](https://github.com/floydspace/serverless-esbuild) | 469 | [`#606`](https://github.com/floydspace/serverless-esbuild/pull/606) |
+| <img src="https://github.com/floydspace.png?size=40" width="20" height="20" alt="floydspace"> | [**floydspace/serverless-esbuild**](https://github.com/floydspace/serverless-esbuild) | 470 | [`#606`](https://github.com/floydspace/serverless-esbuild/pull/606) |
 | <img src="https://github.com/sphinx-gallery.png?size=40" width="20" height="20" alt="sphinx-gallery"> | [**sphinx-gallery/sphinx-gallery**](https://github.com/sphinx-gallery/sphinx-gallery) | 457 | [`#1662`](https://github.com/sphinx-gallery/sphinx-gallery/pull/1662) [`#1668`](https://github.com/sphinx-gallery/sphinx-gallery/pull/1668) |
 | <img src="https://github.com/CS-SI.png?size=40" width="20" height="20" alt="CS-SI"> | [**CS-SI/eodag**](https://github.com/CS-SI/eodag) | 446 | [`#2483`](https://github.com/CS-SI/eodag/pull/2483) |
 | <img src="https://github.com/open-policy-agent.png?size=40" width="20" height="20" alt="open-policy-agent"> | [**open-policy-agent/regal**](https://github.com/open-policy-agent/regal) | 419 | [`#2189`](https://github.com/open-policy-agent/regal/pull/2189) |
